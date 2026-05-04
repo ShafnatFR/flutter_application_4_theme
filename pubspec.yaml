@@ -1,0 +1,38 @@
+name: flutter_application_4_theme
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_fonts: ^8.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  fonts:
+    # - family: Raleway
+    #   fonts:
+    #     - asset: fonts/Raleway-Regular.ttf
+    #     - asset: fonts/Raleway-Italic.ttf
+    #       style: italic
+    # - family: RobotoMono
+    #   fonts:
+    #     - asset: fonts/RobotoMono-Regular.ttf
+    #     - asset: fonts/RobotoMono-Bold.ttf
+    #       weight: 700
+    - family: OldLondon
+      fonts:
+        - asset: fonts/old_london/OldLondon.ttf
+          weight: 200
+        - asset: fonts/old_london/OldLondonAlternate.ttf
+          weight: 500
